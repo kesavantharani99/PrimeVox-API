@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "title": "Sara Prakash",
+    "description": "Family movie",
+    "movie_url": "https://archive.org/download/sample-video_202502/video.mp4",
+    "release_date": "2025-11-07",
+    "languages": "Tamil",
+    "categories": "Family",
+    "industries": "Kollywood",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7d/Example_poster.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Tharani Kesavan",
+    "description": "Love & Romantic Movie",
+    "movie_url": "https://archive.org/download/sample-video_202502/video2.mp4",
+    "release_date": "2025-04-09",
+    "languages": "Hindi",
+    "categories": "Romance",
+    "industries": "Bollywood",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/65/Example_image.jpg"
+  }
+]
